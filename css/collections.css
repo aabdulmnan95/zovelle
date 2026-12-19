@@ -111,3 +111,21 @@ body {
 @media (max-width: 575px) {
     .row.g-4 { grid-template-columns: 1fr; }
 }
+.mb-4 { margin-bottom: 1.5rem; }
+.mx-auto { margin-left: auto; margin-right: auto; }
+.mt-2 { margin-top: .5rem; }
+
+.form-label {
+    display: block;
+    margin-bottom: .5rem;
+    font-weight: 600;
+}
+
+.form-control {
+    box-sizing: border-box;
+    width: 100%;
+    padding: .6rem .75rem;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font: inherit;
+}
