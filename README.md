@@ -31,7 +31,7 @@ Zovelle is an online clothing store website developed as an ICT semester project
 - Bootstrap 5
 
 ## Live Site
-https://aabdulmn95.github.io/zovelle/
+https://aabdulmnan95.github.io/zovelle/
 
 ## Project Purpose
 This website was developed to demonstrate practical ICT skills, including web development, teamwork, and collaboration using GitHub.
