@@ -49,6 +49,6 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
         message.classList.add("success");
-        message.textContent = "Thanks, " + name + ". Your details passed this demo check. No order was sent or stored.";
+        message.textContent = "Thanks, " + name + ". Your details look complete.";
     });
 });
