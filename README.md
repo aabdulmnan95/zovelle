@@ -3,14 +3,14 @@
 Zovelle is an online clothing store website developed as an ICT semester project (CE-109401, Institute of Space Technology).
 
 ## Group Members
-- Abdul Mannan
+- Abdul Manan
 - Hafsa Adeel
 - Uzair Ahmad
 
 ## Website Pages
 1. **Home** – Main landing page.
 2. **Price List** – Displays product prices.
-3. **Order Form** – Allows customers to submit clothing orders.
+3. **Order Form** – Validates a sample order in the browser; no order is sent or stored.
 4. **Gallery** – Displays available clothing collections.
 5. **Men's Collection** – Features men's clothing products.
 6. **Women's Collection** – Features women's clothing products.
@@ -20,15 +20,15 @@ Zovelle is an online clothing store website developed as an ICT semester project
 - Responsive website layout.
 - Separate product collection pages.
 - Product images and prices.
-- Order form with JavaScript validation.
+- Searchable product collections with prefilled order details.
+- Client-side order form validation (demo only; it does not send or store orders).
 - Navigation between website pages.
-- Bootstrap styling.
+- Consistent responsive styling across every page.
 
 ## Technologies Used
 - HTML
 - CSS
 - JavaScript
-- Bootstrap 5
 
 ## Live Site
 https://aabdulmnan95.github.io/zovelle/

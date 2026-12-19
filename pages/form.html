@@ -1,70 +1,93 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zovelle | Order Form</title>
-    <link rel="stylesheet" href="../css/styles.css">
-    <link rel="stylesheet" href="../css/form.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the Zovelle order form demo. This student project validates details in your browser and does not send real orders.">
+  <title>Order Form Demo | Zovelle</title>
+  <link rel="stylesheet" href="../css/styles.css?v=storefront-1">
+  <link rel="stylesheet" href="../css/form.css?v=storefront-1">
 </head>
-
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="site-nav" id="top" aria-label="Main navigation">
+    <a class="site-brand" href="../index.html" aria-label="Zovelle home">Zovelle<span>.</span></a>
+    <div class="site-nav-links">
+      <a href="../index.html">Home</a>
+      <a href="gallery.html">Collections</a>
+      <a href="mens.html">Men</a>
+      <a href="womens.html">Women</a>
+      <a href="winter.html">Winter</a>
+      <a href="table.html">Price list</a>
+      <a class="nav-order" href="form.html" aria-current="page">Order form <span aria-hidden="true">↗</span></a>
+    </div>
+  </nav>
 
-<nav>
-    <a href="../index.html">Home</a>
-    <a href="table.html">Price List</a>
-    <a href="form.html" class="active">Order Form</a>
-    <a href="gallery.html">Gallery</a>
-</nav>
+  <header class="page-hero">
+    <p class="eyebrow">ORDER FORM DEMO</p>
+    <h1>Choose your favorites</h1>
+    <p>Try the sample order flow for the Zovelle semester project.</p>
+  </header>
 
-<header>
-    <h1>Place Your Order</h1>
-    <p>Order your favourite outfit from Zovelle</p>
-</header>
-
-<main>
-    <form id="orderForm">
-
-        <label>Name:</label>
-        <input type="text" id="name" required>
-
-        <label>Email:</label>
-        <input type="email" id="email" required>
-
-        <label>Phone Number:</label>
-        <input type="tel" id="phone" required>
-
-        <label>Clothing Category:</label>
-        <select id="category" required>
-            <option value="">Select Category</option>
-            <option>Men's Wear</option>
-            <option>Women's Wear</option>
-            <option>Winter Collection</option>
-        </select>
-
-        <label>Size:</label>
-        <select id="size" required>
-            <option value="">Select Size</option>
-            <option>Small</option>
-            <option>Medium</option>
-            <option>Large</option>
-            <option>Extra Large</option>
-        </select>
-
-        <label>Quantity:</label>
-        <input type="number" id="quantity" min="1" required>
-
-        <label>Delivery Address:</label>
-        <textarea id="address" required></textarea>
-
-        <button type="submit">Place Order</button>
-
-        <p id="message"></p>
-
+  <main class="page-main" id="main">
+    <p class="order-intro">This is a front-end demo. Your details are checked in this browser only; no order is sent or stored.</p>
+    <form class="order-form" id="orderForm">
+      <p class="form-note">For a smoother demo, choose “Order Now” on a collection item to prefill its name and category.</p>
+      <div class="form-grid">
+        <div class="form-field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" minlength="2" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+        <div class="form-field">
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" required>
+        </div>
+        <div class="form-field">
+          <label for="quantity">Quantity</label>
+          <input type="number" id="quantity" name="quantity" min="1" step="1" value="1" required>
+        </div>
+        <div class="form-field full-width">
+          <label for="product">Selected product <span>(optional)</span></label>
+          <input type="text" id="product" name="product" placeholder="Choose an item from a collection" readonly>
+        </div>
+        <div class="form-field">
+          <label for="category">Clothing category</label>
+          <select id="category" name="category" required>
+            <option value="">Select category</option>
+            <option value="men">Men's wear</option>
+            <option value="women">Women's wear</option>
+            <option value="winter">Winter collection</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="size">Size</label>
+          <select id="size" name="size" required>
+            <option value="">Select size</option>
+            <option value="small">Small</option>
+            <option value="medium">Medium</option>
+            <option value="large">Large</option>
+            <option value="extra-large">Extra large</option>
+          </select>
+        </div>
+        <div class="form-field full-width">
+          <label for="address">Delivery address</label>
+          <textarea id="address" name="address" autocomplete="street-address" required></textarea>
+        </div>
+      </div>
+      <button class="form-submit" type="submit">Check demo order</button>
+      <p class="form-message" id="message" role="status" aria-live="polite"></p>
     </form>
-</main>
+  </main>
 
-<script src="../js/form-validation.js"></script>
-
+  <footer class="site-footer">
+    <a class="site-brand" href="../index.html">Zovelle<span>.</span></a>
+    <p>© 2026 Zovelle <span>·</span> ICT Semester Project</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+  <script src="../js/form-validation.js" defer></script>
 </body>
 </html>

@@ -1,36 +1,40 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore women's everyday clothing and modern styles from Zovelle.">
     <title>Women's Collection | Zovelle</title>
-
-    <link rel="stylesheet" href="../css/styles.css">
-    <link rel="stylesheet" href="../css/collections.css">
+    <link rel="stylesheet" href="../css/styles.css?v=storefront-1">
+    <link rel="stylesheet" href="../css/collections.css?v=storefront-1">
 </head>
-
 <body>
-
-<nav class="navbar navbar-expand-lg">
-    <div class="container">
-        <a class="navbar-brand" href="../index.html">Zovelle</a>
-
-        <div class="navbar-nav">
-            <a class="nav-link" href="../index.html">Home</a>
-            <a class="nav-link" href="table.html">Price List</a>
-            <a class="nav-link" href="form.html">Order Form</a>
-            <a class="nav-link" href="gallery.html">Gallery</a>
-        </div>
+<a class="skip-link" href="#main">Skip to content</a>
+<nav class="site-nav" id="top" aria-label="Main navigation">
+    <a class="site-brand" href="../index.html" aria-label="Zovelle home">Zovelle<span>.</span></a>
+    <div class="site-nav-links">
+        <a href="../index.html">Home</a>
+        <a href="gallery.html">Collections</a>
+        <a href="mens.html">Men</a>
+        <a href="womens.html" aria-current="page">Women</a>
+        <a href="winter.html">Winter</a>
+        <a href="table.html">Price list</a>
+        <a class="nav-order" href="form.html">Order form <span aria-hidden="true">↗</span></a>
     </div>
 </nav>
 
-<div class="container py-5">
+<header class="page-hero">
+    <p class="eyebrow">COLLECTION 02</p>
+    <h1>Women's collection</h1>
+    <p>Everyday pieces and modern styles from Zovelle.</p>
+</header>
 
-    <h1 class="text-center mb-2">Women's Collection</h1>
-
-    <p class="text-center text-muted mb-5">
-        Explore elegant and modern styles from Zovelle.
-    </p>
+<main class="container py-5 collection-main" id="main" data-category="women">
+    <div class="collection-search">
+        <label for="product-search" class="form-label">Search women's products</label>
+        <input id="product-search" class="form-control" type="search" placeholder="Try dress or cardigan" autocomplete="off">
+        <p id="search-status" role="status" aria-live="polite"></p>
+    </div>
 
     <div class="row g-4">
 
@@ -232,11 +236,14 @@
         <a href="gallery.html" class="btn btn-outline-dark">Back to Gallery</a>
     </div>
 
-</div>
+</main>
 
-<footer>
-    <p class="mb-0">© 2026 Zovelle. All Rights Reserved.</p>
+<footer class="site-footer">
+    <a class="site-brand" href="../index.html">Zovelle<span>.</span></a>
+    <p>© 2026 Zovelle <span>·</span> ICT Semester Project</p>
+    <a href="#top">Back to top ↑</a>
 </footer>
 
+<script src="../js/script.js" defer></script>
 </body>
 </html>

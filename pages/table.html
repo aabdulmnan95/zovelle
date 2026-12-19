@@ -1,46 +1,60 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Price List - Zovelle</title>
-  <link rel="stylesheet" href="../css/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse the Zovelle clothing price list for men's, women's, and winter styles.">
+  <title>Price List | Zovelle</title>
+  <link rel="stylesheet" href="../css/styles.css?v=storefront-1">
 </head>
 <body>
-  <nav>
-    <a href="../index.html">Home</a>
-    <a href="table.html" class="active">Price List</a>
-    <a href="form.html">Order Form</a>
-    <a href="gallery.html">Gallery</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="site-nav" id="top" aria-label="Main navigation">
+    <a class="site-brand" href="../index.html" aria-label="Zovelle home">Zovelle<span>.</span></a>
+    <div class="site-nav-links">
+      <a href="../index.html">Home</a>
+      <a href="gallery.html">Collections</a>
+      <a href="mens.html">Men</a>
+      <a href="womens.html">Women</a>
+      <a href="winter.html">Winter</a>
+      <a href="table.html" aria-current="page">Price list</a>
+      <a class="nav-order" href="form.html">Order form <span aria-hidden="true">↗</span></a>
+    </div>
   </nav>
 
-  <header>
-    <h1>Zovelle</h1>
-    <p>Modern clothing for everyday style</p>
+  <header class="page-hero">
+    <p class="eyebrow">PRICE LIST</p>
+    <h1>Prices at a glance</h1>
+    <p>Find the details for each featured style. Prices are shown in PKR.</p>
   </header>
 
-  <main>
-    <h2>Price List</h2>
-<table>
-  <thead>
-    <tr>
-      <th>Item</th>
-      <th>Category</th>
-      <th>Size</th>
-      <th>Price (PKR)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td>Cotton T-Shirt</td><td>Men</td><td>S-XL</td><td>1,500</td></tr>
-    <tr><td>Denim Jeans</td><td>Men</td><td>30-38</td><td>3,500</td></tr>
-    <tr><td>Summer Dress</td><td>Women</td><td>S-L</td><td>3,200</td></tr>
-    <tr><td>Embroidered Kurta</td><td>Women</td><td>S-L</td><td>4,800</td></tr>
-    <tr><td>Hoodie</td><td>Unisex</td><td>M-XL</td><td>2,800</td></tr>
-  </tbody>
-</table>
+  <main class="page-main" id="main">
+    <div class="table-wrap" role="region" aria-label="Zovelle clothing price list" tabindex="0">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Item</th>
+            <th scope="col">Category</th>
+            <th scope="col">Size</th>
+            <th scope="col">Price (PKR)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Cotton T-Shirt</td><td>Men</td><td>S–XL</td><td>1,500</td></tr>
+          <tr><td>Denim Jeans</td><td>Men</td><td>30–38</td><td>3,500</td></tr>
+          <tr><td>Summer Dress</td><td>Women</td><td>S–L</td><td>3,200</td></tr>
+          <tr><td>Embroidered Kurta</td><td>Women</td><td>S–L</td><td>4,800</td></tr>
+          <tr><td>Hoodie</td><td>Unisex</td><td>M–XL</td><td>2,800</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">This price list is part of a student project.</p>
   </main>
-  <footer>
-    <p>&copy; 2026 Zovelle | ICT Semester Project</p>
+
+  <footer class="site-footer">
+    <a class="site-brand" href="../index.html">Zovelle<span>.</span></a>
+    <p>© 2026 Zovelle <span>·</span> ICT Semester Project</p>
+    <a href="#top">Back to top ↑</a>
   </footer>
 </body>
 </html>

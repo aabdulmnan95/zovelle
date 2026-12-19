@@ -1,45 +1,36 @@
-form {
-    max-width: 550px;
-    margin: 25px auto;
-    padding: 25px;
-    background: white;
-    border-radius: 10px;
-    box-shadow: 0 2px 10px #ccc;
+.order-intro { max-width: 650px; margin: 0 auto 22px; color: var(--muted); font-size: .88rem; text-align: center; }
+.order-form {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: clamp(20px, 4vw, 38px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: 0 12px 36px rgba(32, 55, 44, .08);
 }
-
-form label {
-    display: block;
-    margin-top: 15px;
-    font-weight: bold;
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 16px; }
+.form-field { min-width: 0; }
+.form-field.full-width { grid-column: 1 / -1; }
+.form-field label { display: block; margin-bottom: 6px; color: var(--ink); font-size: .76rem; font-weight: 700; }
+.form-field input, .form-field select, .form-field textarea {
+  display: block;
+  width: 100%;
+  min-height: 45px;
+  padding: 10px 12px;
+  color: var(--ink);
+  background: #fffefa;
+  border: 1px solid #c9c9be;
+  border-radius: 0;
 }
+.form-field textarea { min-height: 106px; resize: vertical; }
+.form-field input:focus, .form-field select:focus, .form-field textarea:focus { border-color: var(--terracotta); outline: 3px solid rgba(185, 104, 77, .18); }
+.form-field input[readonly] { color: #676f68; background: #f1f1e9; }
+.form-note { margin: 0 0 22px; padding: 11px 13px; color: #555f56; background: var(--sage); font-size: .75rem; }
+.form-submit { width: 100%; min-height: 47px; margin-top: 21px; color: #fff; background: var(--ink); border: 0; cursor: pointer; font-size: .82rem; font-weight: 700; transition: background .18s ease; }
+.form-submit:hover { background: var(--terracotta-dark); }
+.form-message { min-height: 1.6em; margin: 15px 0 0; color: var(--terracotta-dark); font-size: .82rem; font-weight: 600; }
+.form-message.success { color: #315e40; }
 
-form input,
-form select,
-form textarea {
-    width: 100%;
-    padding: 10px;
-    margin-top: 6px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    box-sizing: border-box;
-}
-
-form textarea {
-    height: 90px;
-}
-
-form button {
-    width: 100%;
-    padding: 12px;
-    margin-top: 20px;
-    background: #2b2b2b;
-    color: white;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-form button:hover {
-    background: #e8b4a0;
-    color: #222;
+@media (max-width: 560px) {
+  .form-grid { grid-template-columns: 1fr; gap: 15px; }
+  .form-field.full-width { grid-column: auto; }
 }

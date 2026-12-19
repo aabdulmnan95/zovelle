@@ -1,115 +1,59 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Zovelle | Gallery</title>
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <link rel="stylesheet" href="../css/styles.css">
-
-    <style>
-        .gallery-main {
-            max-width: 1100px;
-            margin: 30px auto;
-            padding: 20px;
-        }
-
-        .product-card {
-            border: none;
-            box-shadow: 0 2px 10px #ddd;
-            height: 100%;
-            transition: 0.3s;
-        }
-
-        .product-card:hover {
-            transform: translateY(-5px);
-        }
-
-        .product-card img {
-            width: 100%;
-            height: 260px;
-            object-fit: cover;
-        }
-
-        .product-card .btn {
-            background: #2b2b2b;
-            color: white;
-        }
-
-        .product-card .btn:hover {
-            background: #e8b4a0;
-            color: black;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse the Zovelle men's, women's, and winter clothing collections.">
+  <title>Collections | Zovelle</title>
+  <link rel="stylesheet" href="../css/styles.css?v=storefront-1">
 </head>
-
 <body>
-
-<nav>
-    <a href="../index.html">Home</a>
-    <a href="table.html">Price List</a>
-    <a href="form.html">Order Form</a>
-    <a href="gallery.html" class="active">Gallery</a>
-</nav>
-
-<header>
-    <h1>Zovelle Gallery</h1>
-    <p>Explore Our Latest Clothing Collection</p>
-</header>
-
-<div class="container gallery-main">
-
-    <h2 class="text-center mb-4">Our Collections</h2>
-
-    <div class="row g-4">
-
-        <!-- Men's Collection -->
-        <div class="col-md-4">
-            <div class="card product-card">
-                <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600" class="card-img-top" alt="Men's clothing">
-                <div class="card-body text-center">
-                    <h5 class="card-title">Men's Casual Wear</h5>
-                    <p class="card-text">Explore our latest men's fashion.</p>
-                    <a href="mens.html" class="btn">View Collection</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Women's Collection -->
-        <div class="col-md-4">
-            <div class="card product-card">
-                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600" class="card-img-top" alt="Women's clothing">
-                <div class="card-body text-center">
-                    <h5 class="card-title">Women's Fashion</h5>
-                    <p class="card-text">Discover our beautiful women's collection.</p>
-                    <a href="womens.html" class="btn">View Collection</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Winter Collection -->
-        <div class="col-md-4">
-            <div class="card product-card">
-                <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600" class="card-img-top" alt="Winter jacket">
-                <div class="card-body text-center">
-                    <h5 class="card-title">Winter Collection</h5>
-                    <p class="card-text">Stay warm with our winter fashion.</p>
-                    <a href="winter.html" class="btn">View Collection</a>
-                </div>
-            </div>
-        </div>
-
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="site-nav" id="top" aria-label="Main navigation">
+    <a class="site-brand" href="../index.html" aria-label="Zovelle home">Zovelle<span>.</span></a>
+    <div class="site-nav-links">
+      <a href="../index.html">Home</a>
+      <a href="gallery.html" aria-current="page">Collections</a>
+      <a href="mens.html">Men</a>
+      <a href="womens.html">Women</a>
+      <a href="winter.html">Winter</a>
+      <a href="table.html">Price list</a>
+      <a class="nav-order" href="form.html">Order form <span aria-hidden="true">↗</span></a>
     </div>
+  </nav>
 
-</div>
+  <header class="page-hero">
+    <p class="eyebrow">THE ZOVELLE EDIT</p>
+    <h1>Find your kind of style</h1>
+    <p>Start with a collection and follow the look that feels like you.</p>
+  </header>
 
-<footer>
-    <p>&copy; 2026 Zovelle. All Rights Reserved.</p>
-</footer>
+  <main class="home-main" id="main">
+    <section class="home-section" aria-label="Clothing collections">
+      <div class="collection-grid">
+        <a class="collection-tile" href="mens.html">
+          <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=800" alt="Casual pieces from the men's collection" loading="lazy">
+          <span class="tile-index">01 / MEN</span>
+          <span class="tile-caption"><strong>Men's casual wear</strong><span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="collection-tile" href="womens.html">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800" alt="Looks from the women's collection" loading="lazy">
+          <span class="tile-index">02 / WOMEN</span>
+          <span class="tile-caption"><strong>Women's collection</strong><span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="collection-tile" href="winter.html">
+          <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800" alt="A jacket from the winter collection" loading="lazy">
+          <span class="tile-index">03 / WINTER</span>
+          <span class="tile-caption"><strong>Winter layers</strong><span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    </section>
+  </main>
 
+  <footer class="site-footer">
+    <a class="site-brand" href="../index.html">Zovelle<span>.</span></a>
+    <p>© 2026 Zovelle <span>·</span> ICT Semester Project</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
 </body>
 </html>

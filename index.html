@@ -1,45 +1,103 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Zovelle | Home</title>
-  <link rel="stylesheet" href="css/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20372c">
+  <meta name="description" content="Find everyday outfits, fresh styles, and winter layers at Zovelle. Browse the men's, women's, and winter collections.">
+  <title>Zovelle — Wear Your Vibe</title>
+  <link rel="stylesheet" href="css/styles.css?v=storefront-1">
 </head>
 <body>
-  <nav>
-    <a href="index.html" class="active">Home</a>
-    <a href="pages/table.html">Price List</a>
-    <a href="pages/form.html">Order Form</a>
-    <a href="pages/gallery.html">Gallery</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav class="site-nav" id="top" aria-label="Main navigation">
+    <a class="site-brand" href="index.html" aria-label="Zovelle home">Zovelle<span>.</span></a>
+    <div class="site-nav-links">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="pages/gallery.html">Collections</a>
+      <a href="pages/mens.html">Men</a>
+      <a href="pages/womens.html">Women</a>
+      <a href="pages/winter.html">Winter</a>
+      <a href="pages/table.html">Price list</a>
+      <a class="nav-order" href="pages/form.html">Order form <span aria-hidden="true">↗</span></a>
+    </div>
   </nav>
 
-  <header>
-    <h1>Zovelle</h1>
-    <p>Modern clothing for everyday style</p>
+  <header class="home-hero">
+    <div class="home-hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">ZOVELLE&nbsp; / &nbsp;EVERYDAY WARDROBE</p>
+        <h1>Wear your vibe,<br><em>every day.</em></h1>
+        <p>Modern clothing for everyday style. Explore easygoing favorites, fresh looks, and cozy winter layers.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="pages/gallery.html">Explore collections <span aria-hidden="true">→</span></a>
+          <a class="hero-text-link" href="pages/table.html">See the price list</a>
+        </div>
+        <span class="hero-index">STYLE FOR THE DAYS THAT MAKE YOU, YOU.</span>
+      </div>
+      <figure class="hero-photo">
+        <img src="images/hero.jpg" alt="The Zovelle clothing store and its everyday collection">
+        <figcaption><span>01 / THE ZOVELLE EDIT</span><span>Wear Your Vibe</span></figcaption>
+      </figure>
+    </div>
   </header>
 
-  <main>
-    <img src="images/hero.jpg" alt="Zovelle clothing collection">
-    <h2>Welcome to Zovelle</h2>
-    <p>Zovelle is an online clothing store offering stylish, comfortable and affordable outfits for everyone. Browse our price list, view our gallery and place an order through our order form.</p>
-    <h2>Featured Collections</h2>
-    <ul>
-      <li>Men's Casual Wear</li>
-      <li>Women's Everyday Wear</li>
-      <li>Winter Hoodies</li>
-    </ul>
+  <main class="home-main" id="main">
+    <section class="home-section" aria-labelledby="collections-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">FIND YOUR FIT</p>
+          <h2 id="collections-title">Shop the collections</h2>
+        </div>
+        <a class="section-link" href="pages/gallery.html">Browse all <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="collection-grid">
+        <a class="collection-tile" href="pages/mens.html">
+          <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=800" alt="Casual pieces from the men's collection" loading="lazy">
+          <span class="tile-index">01 / MEN</span>
+          <span class="tile-caption"><strong>Everyday, reworked.</strong><span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="collection-tile" href="pages/womens.html">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800" alt="Looks from the women's collection" loading="lazy">
+          <span class="tile-index">02 / WOMEN</span>
+          <span class="tile-caption"><strong>Made for your mood.</strong><span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="collection-tile" href="pages/winter.html">
+          <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800" alt="A jacket from the winter collection" loading="lazy">
+          <span class="tile-index">03 / WINTER</span>
+          <span class="tile-caption"><strong>Layers with a little more.</strong><span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    </section>
 
-    <h2>Our Team</h2>
-    <ul>
-      <li>Abdul Manan</li>
-      <li>Hafsa Adeel</li>
-      <li>Uzair Ahmad</li>
-    </ul>
+    <section class="shop-note" aria-labelledby="shop-note-title">
+      <p class="eyebrow">A NOTE FROM ZOVELLE</p>
+      <div class="shop-note-row">
+        <h2 id="shop-note-title">A good outfit<br>starts with <em>you.</em></h2>
+        <div>
+          <p>From everyday staples to cool-weather layers, take a look around and find something that feels like your style.</p>
+          <a class="button button-dark" href="pages/form.html">Try the order form <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="team-section" aria-labelledby="team-title">
+      <div>
+        <p class="eyebrow">MADE AS A TEAM</p>
+        <h2 id="team-title">Meet the people<br>behind the project.</h2>
+      </div>
+      <ul class="team-list">
+        <li>Abdul Manan</li>
+        <li>Hafsa Adeel</li>
+        <li>Uzair Ahmad</li>
+      </ul>
+    </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 Zovelle | ICT Semester Project</p>
+  <footer class="site-footer">
+    <a class="site-brand" href="index.html">Zovelle<span>.</span></a>
+    <p>© 2026 Zovelle <span>·</span> ICT Semester Project</p>
+    <a href="#top">Back to top ↑</a>
   </footer>
 </body>
 </html>
